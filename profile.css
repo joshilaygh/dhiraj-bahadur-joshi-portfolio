@@ -315,30 +315,6 @@ a {
   isolation: isolate;
 }
 
-.hero-art-orbit {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: min(430px, 95%);
-  aspect-ratio: 1;
-  border: 1px solid #557b694a;
-  border-radius: 50%;
-  transform: translate(-47%, -50%);
-}
-
-.hero-art-orbit::before,
-.hero-art-orbit::after {
-  position: absolute;
-  inset: 25px;
-  border: 1px solid #557b6924;
-  border-radius: 50%;
-  content: "";
-}
-
-.hero-art-orbit::after {
-  inset: 54px;
-}
-
 .portrait-frame {
   position: absolute;
   top: 5%;
@@ -1582,10 +1558,6 @@ a.project-card:hover {
     margin: 6px auto 0;
   }
 
-  .hero-art-orbit {
-    width: min(315px, 90%);
-  }
-
   .portrait-frame {
     top: 3%;
     left: 17%;
@@ -1800,10 +1772,6 @@ a.project-card:hover {
 
   .hero-art {
     height: 330px;
-  }
-
-  .hero-art-orbit {
-    width: 270px;
   }
 
   .hero-sticker {
